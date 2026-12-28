@@ -9,3 +9,4 @@ a{color:#58b4ff}
 .lang{margin:1em 0 2em}
 hr{border:0;border-top:1px solid #30363d;margin:3em 0}
 footer{margin-top:3em;color:#8b949e;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}article{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:16px}article img,.ph{width:72px;height:72px;border-radius:16px;background:#21262d}article h3{margin:.6em 0 .2em}article p{margin:.3em 0}
